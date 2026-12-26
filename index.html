@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+   <html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="description" content="Responsive expanding animated navbar with a mega menu, built with HTML, CSS and GSAP.">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <!--=============== REMIXICONS - Insert link for icons ===============-->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.css">
+
+      <!--=============== CSS ===============-->
+      <link rel="stylesheet" href="assets/css/styles.css">
+
+      <title>Responsive Expanding Animated Navbar - Bedimcode</title>
+   </head>
+   <body>
+      <!--==================== HEADER & NAV ====================-->
+      <header class="header" id="header">
+         <nav class="nav" id="nav">
+            <div class="nav__data">
+               <!-- Toggle -->
+               <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+                  <span class="nav__toggle-icon">
+                     <span></span>
+                     <span></span>
+                  </span>
+                  Menu
+               </button>
+
+               <a href="/index.html" class="nav__logo">LOGX</a>
+
+               <div class="nav__actions">
+                  <a href="#" class="nav__login">Login</a>
+                  <a href="#" class="nav__join">Join</a>
+               </div>
+            </div>
+
+            <div class="nav__menu" id="nav-menu">
+               <div class="nav__content">
+                  <!-- Products -->
+                  <div class="nav__products">
+                     <span class="nav__label">OUR PRODUCTS</span>
+
+                     <ul class="nav__list">
+                        <li>
+                           <a href="#" class="nav__link">Source Code</a>
+                        </li>
+
+                        <li>
+                           <a href="#" class="nav__link">Responsive Web Course</a>
+                        </li>
+
+                        <li>
+                           <a href="#" class="nav__link">Animated Buttons</a>
+                        </li>
+
+                        <li>
+                           <a href="#" class="nav__link">Free Icons</a>
+                        </li>
+
+                        <li>
+                           <a href="#" class="nav__link">Community</a>
+                        </li>
+                     </ul>
+                  </div>
+
+                  <!-- Explore -->
+                  <div class="nav__explore">
+                     <span class="nav__label">EXPLORE</span>
+
+                     <ul class="nav__list">
+                        <li>
+                           <a href="#" class="nav__link">Showcase</a>
+                        </li>
+
+                        <li>
+                           <a href="#" class="nav__link">Projects</a>
+                        </li>
+
+                        <li>
+                           <a href="#" class="nav__link">Pricing</a>
+                        </li>
+                     </ul>
+
+                     <div class="nav__social">
+                        <a href="https://www.linkedin.com/" target="_blank" class="nav__social-link">
+                           <i class="ri-linkedin-box-line"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/" target="_blank" class="nav__social-link">
+                           <i class="ri-instagram-line"></i>
+                        </a>
+
+                        <a href="https://x.com/" target="_blank" class="nav__social-link">
+                           <i class="ri-twitter-x-fill"></i>
+                        </a>
+                     </div>
+                  </div>
+
+                  <!-- Promo -->
+                  <div class="nav__promo">
+                     <div class="nav__tags">
+                        <span class="nav__tag">START</span>
+                        <span class="nav__tag">LEARNING</span>
+                     </div>
+
+                     <h2 class="nav__promo-title">
+                        Responsive <br>
+                        Web Course
+                     </h2>
+
+                     <img src="assets/img/curse.png" alt="image" class="nav__promo-img">
+
+                     <a href="#" class="nav__promo-button">More info</a>
+                  </div>
+
+                  <!-- Buttons -->
+                  <div class="nav__buttons">
+                     <a href="#" class="nav__button">Member Login</a>
+                     <a href="#" class="nav__button nav__button-join">Join Logx</a>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+
+      <!--==================== OVERLAY ====================-->
+      <div class="overlay" id="overlay"></div>
+
+      <!--=============== GSAP ===============-->
+      <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+
+      <!--=============== MAIN JS ===============-->
+      <script src="assets/js/main.js"></script>
+   </body>
+</html>
